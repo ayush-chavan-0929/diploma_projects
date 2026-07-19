@@ -1,133 +1,325 @@
-# 🎓 Diploma Projects
+# 📊 Student Marks Analysis System
 
-Welcome to my **Diploma Projects** repository.
+A comprehensive **Python-based Student Marks Analysis System** developed to demonstrate data generation, statistical analysis, report card generation, and data processing using **NumPy** and **Pandas**.
 
-This repository contains a collection of projects completed as part of my diploma coursework and self-learning journey. The projects cover various programming concepts, software development practices, and Python applications.
-
-The goal of this repository is to maintain all diploma-related projects in one place while documenting the technologies, concepts, and implementation details of each project.
+The application automatically generates marks for students across multiple subjects, performs statistical analysis, assigns grades, identifies toppers, and generates report cards through a **menu-driven console application**.
 
 ---
 
-## 📂 Repository Structure
+# 📌 Project Objectives
 
-Each project is maintained in its own branch (or folder, where applicable) to keep the repository organized.
-
-| Project                              | Description                                                                                                                                                                               | Status      |
-| ------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
-| **student-record-management-system** | A Python-based Student Record Management System with both Console and Streamlit interfaces. Demonstrates CRUD operations, file handling, modular programming, and object-oriented design. | ✅ Completed |
-
-> More diploma projects will be added over time.
+* Generate marks for students automatically.
+* Perform statistical analysis on student performance.
+* Assign grades based on percentage.
+* Generate report cards.
+* Display subject-wise analysis.
+* Practice modular programming using Python.
 
 ---
 
-## 🚀 Technologies Used
+# ✨ Features
 
-Depending on the project, the repository may include:
+## Student Dataset Generation
 
-* Python
-* Streamlit
+* Generate marks for any number of students.
+* Generate marks for five subjects:
+
+  * Mathematics
+  * Science
+  * English
+  * History
+  * Computer
+* Automatically calculate:
+
+  * Total Marks
+  * Average
+  * Percentage
+
+---
+
+## Statistical Analysis
+
+* Total Students
+* Highest Percentage
+* Lowest Percentage
+* Average Percentage
+* Median
+* Standard Deviation
+* Overall Matrix Statistics
+* Subject-wise Statistics
+
+---
+
+## Student Classification
+
+* Students Above 75%
+* Students Between 35% and 75%
+* Students Below 35%
+* Pass / Fail Summary
+
+---
+
+## Grade Analysis
+
+Grades are assigned automatically based on percentage.
+
+| Percentage | Grade |
+| ---------- | ----- |
+| 90 – 100   | A+    |
+| 80 – 89    | A     |
+| 70 – 79    | B+    |
+| 60 – 69    | B     |
+| 50 – 59    | C     |
+| 35 – 49    | D     |
+| Below 35   | Fail  |
+
+---
+
+## Rankings
+
+* Top 5 Students
+* Bottom 5 Students
+* Student Ranking
+* Subject-wise Toppers
+
+---
+
+## Report Card
+
+Generate report cards containing:
+
+* Roll Number
+* Student Name
+* Subject-wise Marks
+* Total
+* Average
+* Percentage
+* Grade
+* Result
+
+Report cards can also be exported as CSV files.
+
+---
+
+# 🛠️ Technologies Used
+
+* Python 3.x
+* NumPy
 * Pandas
-* Object-Oriented Programming (OOP)
-* File Handling
-* Git & GitHub
-* Data Structures and Algorithms
-* Software Engineering Principles
 
 ---
 
-## 📁 Current Project
+# 📁 Project Structure
 
-### Student Record Management System
+```text
+student_marks_analysis/
+│
+├── app/
+│   ├── __init__.py
+│   ├── generator.py
+│   ├── statistics.py
+│   ├── grades.py
+│   ├── report.py
+│   └── console_app.py
+│
+├── data/
+│   ├── students.csv
+│   └── report_cards.csv
+│
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
 
-A complete student management application developed using Python.
+---
 
-### Features
+# 📄 Module Description
 
-* Add Student
+## `generator.py`
+
+Responsible for generating and managing the student dataset.
+
+Features:
+
+* Generate student names
+* Generate random marks
+* Calculate Total
+* Calculate Average
+* Calculate Percentage
+* Save dataset
+* Load dataset
+
+---
+
+## `statistics.py`
+
+Performs statistical analysis.
+
+Functions include:
+
+* Overall Statistics
+* Matrix Statistics
+* Subject Statistics
+* Student Counts
+* Top 5 Students
+* Bottom 5 Students
+* Subject Toppers
+* Student Ranking
+
+---
+
+## `grades.py`
+
+Responsible for grading students.
+
+Functions include:
+
+* Grade Assignment
+* Pass / Fail Status
+* Grade Distribution
+* Grade Summary
+
+---
+
+## `report.py`
+
+Generates report cards.
+
+Functions include:
+
+* Individual Report Card
+* Search by Roll Number
+* Search by Name
+* Export Report Cards
+* Marks Sheet
+* Passed Students
+* Failed Students
+
+---
+
+## `console_app.py`
+
+A menu-driven console application that provides access to all features of the project.
+
+Menu options include:
+
+* Generate New Dataset
 * View Students
-* Search Student by Roll Number
-* Update Student Marks
-* Delete Student Record
-* Display Students Sorted by Marks
-* Display Students with Marks Greater Than 75
-* Export Top 3 Performing Students
-* Backup Student Records
-* Statistics Dashboard
-* Console-Based Application
-* Streamlit Web Application
+* Overall Statistics
+* Grade Distribution
+* Pass / Fail Summary
+* Top 5 Students
+* Bottom 5 Students
+* Students Above 75%
+* Students Below 35%
+* Students Between 35% and 75%
+* Subject Statistics
+* Subject-wise Toppers
+* Search Report Card
+* Export Report Cards
+* Exit
 
 ---
 
-## 🌿 Branches
+# 📊 Subjects
 
-Projects are maintained in separate branches for better organization.
+The project uses five subjects:
 
-Current branches include:
-
-* `main` – Repository home page and documentation
-* `student-record-management-system` – Student Record Management System project
-
----
-
-## 📌 Objectives
-
-This repository is intended to:
-
-* Showcase diploma coursework and projects.
-* Practice software development using Python.
-* Demonstrate problem-solving and programming skills.
-* Maintain a structured portfolio of academic projects.
-* Serve as a reference for future learning and improvements.
+* Mathematics
+* Science
+* English
+* History
+* Computer
 
 ---
 
-## 🛠️ Getting Started
+# 📈 Statistical Calculations
 
-Clone the repository:
+The system computes:
+
+* Maximum
+* Minimum
+* Mean
+* Median
+* Standard Deviation
+* Grand Total
+* Overall Average
+* Student Rankings
+
+---
+
+# ▶️ Running the Application
+
+## Install Dependencies
 
 ```bash
-git clone https://github.com/SuyashUtekar/Diploma_projects.git
+pip install -r requirements.txt
 ```
 
-List all available branches:
+## Run the Console Application
 
 ```bash
-git branch -r
+python app/console_app.py
 ```
-
-Switch to a project branch:
-
-```bash
-git checkout student-record-management-system
-```
-
-or
-
-```bash
-git switch student-record-management-system
-```
-
-Follow the project-specific `README.md` available in that branch for installation and execution instructions.
 
 ---
 
-## 📈 Future Projects
+# 📋 Assignment Coverage
 
-Some projects that may be added in the future include:
-
-* Library Management System
-* Banking Management System
-* Employee Management System
-* Inventory Management System
-* File Handling Applications
-* Database Applications
-* Python GUI Projects
-* Web Development Projects
+| Question                       | Status |
+| ------------------------------ | :----: |
+| Generate marks for 50 students |    ✅   |
+| Calculate Total                |    ✅   |
+| Calculate Average              |    ✅   |
+| Highest Marks                  |    ✅   |
+| Lowest Marks                   |    ✅   |
+| Count Above 75                 |    ✅   |
+| Count Below 35                 |    ✅   |
+| Count Between 35–75            |    ✅   |
+| Assign Grades                  |    ✅   |
+| Display Top 5 Marks            |    ✅   |
+| Display Bottom 5 Marks         |    ✅   |
+| Find Median                    |    ✅   |
+| Find Standard Deviation        |    ✅   |
+| Create 5-Subject Marks Matrix  |    ✅   |
+| Find Topper in Each Subject    |    ✅   |
+| Generate Report Cards          |    ✅   |
 
 ---
 
-## 👨‍💻 Author
+# 📚 Concepts Demonstrated
+
+* Modular Programming
+* File Handling
+* Data Analysis with Pandas
+* Numerical Computing with NumPy
+* Statistical Analysis
+* Matrix Operations
+* CSV File Handling
+* Python Functions
+* Data Processing
+* Console-Based Application Development
+
+---
+
+# 🚀 Future Enhancements
+
+Possible improvements include:
+
+* Database integration (SQLite/MySQL)
+* PDF report card generation
+* Excel export
+* Graphical data visualization
+* Attendance management
+* Student performance trends
+* Subject-wise comparison reports
+* Search and filtering enhancements
+* Student management system integration
+
+---
+
+# 👨‍💻 Author
 
 **Suyash Utekar**
 
-This repository serves as a collection of diploma projects developed for academic learning, practical implementation, and continuous improvement in software development.
+This project was developed as part of a diploma assignment to demonstrate Python programming, statistical analysis, modular software design, and data processing using NumPy and Pandas.
