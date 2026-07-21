@@ -320,6 +320,6 @@ Possible improvements include:
 
 # 👨‍💻 Author
 
-**Suyash Utekar**
+**Ayush Chavan**
 
 This project was developed as part of a diploma assignment to demonstrate Python programming, statistical analysis, modular software design, and data processing using NumPy and Pandas.
