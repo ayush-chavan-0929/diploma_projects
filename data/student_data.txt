@@ -1,5 +1,0 @@
-62,Suyash Utekar,95.4
-69,Ayush Chavan,94.0
-56,Sujal Vasave,89.0
-45,Atharva Kadam,67.0
-54,Shreyas Patil,1.01
